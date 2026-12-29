@@ -1,0 +1,63 @@
+<!-- NavMenu (Full-Screen Overlay) -->
+  <div id="nav-menu-overlay" role="dialog" aria-modal="true" aria-label="Navigation Menu">
+    <div class="shell nav-menu-top">
+      <div class="nav-menu-brand">
+        <svg viewBox="0 0 48 48" width="1.25rem" height="1.25rem" fill="currentColor">
+          <path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/>
+        </svg>
+        <span>Data & AI</span>
+      </div>
+      <button type="button" id="menu-close-btn" class="nav-close-btn" aria-label="Close Menu">
+        <svg viewBox="0 0 24 24" width="0.875rem" height="0.875rem" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 4l16 16M20 4 4 20"/>
+        </svg>
+        <span>Close</span>
+      </button>
+    </div>
+
+    <div class="shell nav-menu-center">
+      <ul class="nav-menu-list">
+        <li>
+          <button type="button" class="nav-menu-item-btn" data-nav-target="home" style="transition-delay: 80ms;">
+            <span class="nav-menu-num">01</span>
+            <span class="nav-menu-text">Home</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="nav-menu-item-btn" data-nav-target="works" style="transition-delay: 125ms;">
+            <span class="nav-menu-num">02</span>
+            <span class="nav-menu-text">Projects</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="nav-menu-item-btn" data-nav-target="services" style="transition-delay: 170ms;">
+            <span class="nav-menu-num">03</span>
+            <span class="nav-menu-text">Capabilities</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="nav-menu-item-btn" data-nav-target="about" style="transition-delay: 215ms;">
+            <span class="nav-menu-num">04</span>
+            <span class="nav-menu-text">About</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="nav-menu-item-btn" data-nav-target="about" style="transition-delay: 260ms;">
+            <span class="nav-menu-num">05</span>
+            <span class="nav-menu-text">Research</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="nav-menu-item-btn" data-nav-target="modal-request" style="transition-delay: 305ms;">
+            <span class="nav-menu-num">06</span>
+            <span class="nav-menu-text">Contact</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="shell nav-menu-bottom">
+      <span id="nav-live-time">Local time — 1:30pm</span>
+      <button type="button" class="nav-menu-cta" data-open-modal="request">Start a project →</button>
+    </div>
+  </div>

@@ -1,0 +1,160 @@
+<!-- 1) Hero Section with Liquid Cursor Reveal -->
+    <section id="home">
+      <!-- Full-bleed background: Base black & white photo, canvas reveals color photo on cursor trail -->
+      <div id="hero-liquid-wrap" class="liquid-reveal-wrap">
+        <!-- Base black & white portrait -->
+        <img
+          id="liquid-base-img"
+          class="liquid-base-img"
+          src="hero-bw.jpg"
+          alt="Portrait (Black & White)"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <!-- Liquid reveal canvas paints color portrait on cursor movement -->
+        <canvas id="liquid-canvas" class="liquid-canvas" aria-hidden="true"></canvas>
+      </div>
+
+      <!-- Legibility vignette -->
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <!-- Watermark -->
+      <div id="hero-watermark" class="hero-watermark" aria-hidden="true">DATA & AI</div>
+
+      <!-- Content grid -->
+      <div class="shell hero-grid">
+        <!-- Left column -->
+        <div class="hero-left">
+          <div id="hero-eyebrow" class="eyebrow eyebrow-light hero-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>Data Scientist & Machine Learning Engineer</span>
+          </div>
+
+          <h1 id="hero-h1" class="hero-h1">
+            <span class="line-clip"><span class="line-inner" style="transition-delay: 250ms;">Transforming data</span></span>
+            <span class="line-clip"><span class="line-inner" style="transition-delay: 370ms;">into predictive</span></span>
+            <span class="line-clip"><span class="line-inner" style="transition-delay: 490ms;">intelligence.</span></span>
+          </h1>
+
+          <div id="hero-rating" class="hero-rating">
+            <span class="stars-row" aria-label="5 stars rating">
+              <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
+              <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
+              <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
+              <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
+              <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
+            </span>
+            <span class="rating-text">50M+ Data points modeled • Production AI</span>
+          </div>
+
+          <div id="hero-ctas" class="hero-ctas">
+            <button type="button" class="pill-btn pill-btn-light has-arrow" data-open-modal="request">
+              <span class="pill-btn-inner">
+                Let's Connect
+                <span class="pill-btn-badge arrow-right">
+                  <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M13 6l6 6-6 6"/>
+                  </svg>
+                </span>
+              </span>
+            </button>
+            <button type="button" class="pill-btn pill-btn-outline-white no-arrow" data-scroll-to="works">
+              <span class="pill-btn-inner">View Projects</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div class="hero-right">
+          <!-- Hero Card Carousel -->
+          <div id="hero-card" class="hero-card">
+            <div id="hero-carousel-card" class="hero-card-inner">
+              <div class="hero-card-tile">
+                <svg viewBox="0 0 48 48" width="1.875rem" height="1.875rem" fill="currentColor" aria-hidden="true">
+                  <path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/>
+                </svg>
+              </div>
+
+              <div class="hero-card-panel">
+                <div class="hero-card-slot">
+                  <div id="card-slide-0" class="hero-card-content active">
+                    <span class="hero-card-caption">Predictive Modeling</span>
+                    <span class="hero-card-title">Production deep learning architectures.</span>
+                  </div>
+                  <div id="card-slide-1" class="hero-card-content in-from-down">
+                    <span class="hero-card-caption">Generative AI & LLMs</span>
+                    <span class="hero-card-title">Agentic workflows and RAG pipelines.</span>
+                  </div>
+                  <div id="card-slide-2" class="hero-card-content in-from-down">
+                    <span class="hero-card-caption">Data Pipelines</span>
+                    <span class="hero-card-title">Scalable ETL and real-time streaming.</span>
+                  </div>
+                </div>
+
+                <div class="hero-card-bottom">
+                  <div class="hero-card-dots">
+                    <span class="card-dot active"></span>
+                    <span class="card-dot"></span>
+                    <span class="card-dot"></span>
+                  </div>
+                  <div class="hero-card-arrows">
+                    <button type="button" id="card-prev-btn" class="card-nav-btn prev" aria-label="Previous slide">
+                      <svg viewBox="0 0 24 24" width="0.875rem" height="0.875rem" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M13 6l6 6-6 6"/>
+                      </svg>
+                    </button>
+                    <button type="button" id="card-next-btn" class="card-nav-btn next" aria-label="Next slide">
+                      <svg viewBox="0 0 24 24" width="0.875rem" height="0.875rem" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M13 6l6 6-6 6"/>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Technical Stack -->
+          <div id="hero-partners" class="hero-partners">
+            <div class="partners-label">Core Tech Stack</div>
+            <div class="partners-grid">
+              <span class="partner-item">
+                <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+                Python
+              </span>
+              <span class="partner-item">
+                <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+                PyTorch
+              </span>
+              <span class="partner-item">
+                <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+                SQL
+              </span>
+              <span class="partner-item">
+                <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+                TensorFlow
+              </span>
+              <span class="partner-item">
+                <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+                Spark
+              </span>
+              <span class="partner-item">
+                <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+                Docker
+              </span>
+              <span class="partner-item">
+                <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+                LangChain
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Status Bar -->
+      <div id="hero-status-bar" class="shell hero-status-bar">
+        <span>Available for High-Impact Roles</span>
+        <span class="status-center">Remote & Worldwide</span>
+        <span class="status-right">Scroll to explore ↓</span>
+      </div>
+    </section>

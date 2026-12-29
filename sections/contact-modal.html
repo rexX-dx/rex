@@ -1,0 +1,64 @@
+<!-- Request / Contact Modal -->
+  <div id="request-modal-overlay" role="dialog" aria-modal="true" aria-label="Start a conversation form">
+    <div class="modal-panel">
+      <button type="button" id="modal-close-btn" class="modal-close-btn" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 4l16 16M20 4 4 20"/>
+        </svg>
+      </button>
+
+      <div id="modal-form-view">
+        <div class="modal-header-block">
+          <div class="modal-eyebrow">
+            <span class="modal-eyebrow-dot"></span>
+            <span>Let's Connect</span>
+          </div>
+          <h2 class="modal-h2">Tell me what you're building.</h2>
+        </div>
+
+        <form id="request-form" class="modal-form">
+          <div class="modal-field">
+            <label for="req-name" class="field-label">Name</label>
+            <input id="req-name" type="text" class="field-input" placeholder="Your name" required />
+          </div>
+
+          <div class="modal-field">
+            <label for="req-email" class="field-label">Email</label>
+            <input id="req-email" type="email" class="field-input" placeholder="you@company.com" required />
+          </div>
+
+          <div class="modal-field">
+            <label for="req-project" class="field-label">Problem / Dataset Details</label>
+            <textarea id="req-project" class="field-input field-textarea" rows="4" placeholder="Briefly describe your objectives, dataset, timeline or role requirements." required></textarea>
+          </div>
+
+          <div class="modal-bottom-row">
+            <span class="modal-reply-note">I reply within one business day.</span>
+            <button type="submit" id="modal-submit-btn" class="pill-btn pill-btn-dark has-arrow">
+              <span class="pill-btn-inner">
+                <span id="modal-submit-text">Send message</span>
+                <span class="pill-btn-badge arrow-up-right">
+                  <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M8 7h9v9"/>
+                  </svg>
+                </span>
+              </span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div id="modal-success-view" class="modal-success" style="display: none;">
+        <div class="modal-success-badge">
+          <svg viewBox="0 0 48 48" width="1.5rem" height="1.5rem" fill="currentColor">
+            <path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/>
+          </svg>
+        </div>
+        <h2 class="modal-success-h2">Message received</h2>
+        <p class="modal-success-desc">Thank you for reaching out — I will get back to you within one business day.</p>
+        <button type="button" id="modal-success-close-btn" class="pill-btn pill-btn-dark no-arrow">
+          <span class="pill-btn-inner">Close</span>
+        </button>
+      </div>
+    </div>
+  </div>
