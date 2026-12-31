@@ -7,7 +7,7 @@
           id="liquid-base-img"
           class="liquid-base-img"
           src="hero-bw.jpg"
-          alt="Portrait (Black & White)"
+          alt="Ritama Dutta portrait (Black & White)"
           loading="eager"
           fetchpriority="high"
         />
@@ -37,18 +37,13 @@
           </h1>
 
           <div id="hero-rating" class="hero-rating">
-            <span class="stars-row" aria-label="5 stars rating">
-              <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
-              <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
-              <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
-              <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
-              <svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></svg>
-            </span>
-            <span class="rating-text">50M+ Data points modeled • Production AI</span>
+            <span class="rating-text">MSc Data Science student</span>
+            <span class="rating-sep" aria-hidden="true">•</span>
+            <span class="rating-accent">Hi Ritama</span>
           </div>
 
           <div id="hero-ctas" class="hero-ctas">
-            <button type="button" class="pill-btn pill-btn-light has-arrow" data-open-modal="request">
+            <button type="button" class="pill-btn pill-btn-light has-arrow" data-open-modal="connect">
               <span class="pill-btn-inner">
                 Let's Connect
                 <span class="pill-btn-badge arrow-right">
@@ -61,49 +56,91 @@
             <button type="button" class="pill-btn pill-btn-outline-white no-arrow" data-scroll-to="works">
               <span class="pill-btn-inner">View Projects</span>
             </button>
+            <a href="Ritama_Dutta_Resume.pdf" download="Ritama_Dutta_Resume.pdf" class="pill-btn pill-btn-outline-white has-arrow">
+              <span class="pill-btn-inner">
+                Download Resume
+                <span class="pill-btn-badge arrow-down">
+                  <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/>
+                  </svg>
+                </span>
+              </span>
+            </a>
           </div>
         </div>
 
         <!-- Right column -->
         <div class="hero-right">
-          <!-- Hero Card Carousel -->
+          <!--
+            Currently Learning Carousel Card
+            HOW TO EDIT:
+            1) Text: Edit the 3 `card-slide-*` titles below (0, 1, 2).
+            2) Images: Drop your images in C:\Portfolio\ (e.g. learning-dl.jpg, learning-agent.jpg, learning-stats.jpg)
+               and replace the placeholder <svg> inside each `.learning-tile-slide` with:
+               <img src="learning-dl.jpg" alt="Learning Deep Learning" class="hero-card-tile-img" />
+          -->
           <div id="hero-card" class="hero-card">
-            <div id="hero-carousel-card" class="hero-card-inner">
+            <div class="hero-card-header">
+              <span class="hero-card-header-dot" aria-hidden="true"></span>
+              <span>Currently Learning</span>
+            </div>
+            <div id="hero-carousel-card" class="hero-card-inner" aria-label="Currently Learning carousel — swipe left or right to switch">
               <div class="hero-card-tile">
-                <svg viewBox="0 0 48 48" width="1.875rem" height="1.875rem" fill="currentColor" aria-hidden="true">
-                  <path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/>
-                </svg>
+                <!-- Tile for Slide 0: Learning Deep Learning (add your image here later) -->
+                <div id="tile-slide-0" class="learning-tile-slide active">
+                  <!-- <img src="learning-dl.jpg" alt="Learning Deep Learning" class="hero-card-tile-img" /> -->
+                  <svg viewBox="0 0 48 48" width="1.875rem" height="1.875rem" fill="currentColor" aria-hidden="true">
+                    <path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/>
+                  </svg>
+                  <span class="tile-placeholder-label">Image 1</span>
+                </div>
+                <!-- Tile for Slide 1: Agent AI (add your image here later) -->
+                <div id="tile-slide-1" class="learning-tile-slide">
+                  <!-- <img src="learning-agent.jpg" alt="Agent AI" class="hero-card-tile-img" /> -->
+                  <svg viewBox="0 0 24 24" width="1.75rem" height="1.75rem" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M8 14h.01M16 14h.01M9 17h6"/>
+                  </svg>
+                  <span class="tile-placeholder-label">Image 2</span>
+                </div>
+                <!-- Tile for Slide 2: AI Optimization on Statistical Models (add your image here later) -->
+                <div id="tile-slide-2" class="learning-tile-slide">
+                  <!-- <img src="learning-stats.jpg" alt="AI Optimization on Statistical Models" class="hero-card-tile-img" /> -->
+                  <svg viewBox="0 0 24 24" width="1.75rem" height="1.75rem" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 17l5-5 4 4 9-9"/><path d="M15 7h6v6"/>
+                  </svg>
+                  <span class="tile-placeholder-label">Image 3</span>
+                </div>
               </div>
 
               <div class="hero-card-panel">
                 <div class="hero-card-slot">
                   <div id="card-slide-0" class="hero-card-content active">
-                    <span class="hero-card-caption">Predictive Modeling</span>
-                    <span class="hero-card-title">Production deep learning architectures.</span>
+                    <span class="hero-card-caption">01 / Focus</span>
+                    <span class="hero-card-title">Learning Deep Learning</span>
                   </div>
                   <div id="card-slide-1" class="hero-card-content in-from-down">
-                    <span class="hero-card-caption">Generative AI & LLMs</span>
-                    <span class="hero-card-title">Agentic workflows and RAG pipelines.</span>
+                    <span class="hero-card-caption">02 / Focus</span>
+                    <span class="hero-card-title">Agent AI</span>
                   </div>
                   <div id="card-slide-2" class="hero-card-content in-from-down">
-                    <span class="hero-card-caption">Data Pipelines</span>
-                    <span class="hero-card-title">Scalable ETL and real-time streaming.</span>
+                    <span class="hero-card-caption">03 / Research</span>
+                    <span class="hero-card-title">Researching on AI Optimization on Statistical Models</span>
                   </div>
                 </div>
 
                 <div class="hero-card-bottom">
-                  <div class="hero-card-dots">
-                    <span class="card-dot active"></span>
-                    <span class="card-dot"></span>
-                    <span class="card-dot"></span>
+                  <div class="hero-card-dots" role="tablist" aria-label="Learning topics">
+                    <button type="button" class="card-dot active" data-slide-index="0" aria-label="Topic 1: Learning Deep Learning"></button>
+                    <button type="button" class="card-dot" data-slide-index="1" aria-label="Topic 2: Agent AI"></button>
+                    <button type="button" class="card-dot" data-slide-index="2" aria-label="Topic 3: AI Optimization on Statistical Models"></button>
                   </div>
                   <div class="hero-card-arrows">
-                    <button type="button" id="card-prev-btn" class="card-nav-btn prev" aria-label="Previous slide">
+                    <button type="button" id="card-prev-btn" class="card-nav-btn prev" aria-label="Previous topic">
                       <svg viewBox="0 0 24 24" width="0.875rem" height="0.875rem" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M5 12h14M13 6l6 6-6 6"/>
                       </svg>
                     </button>
-                    <button type="button" id="card-next-btn" class="card-nav-btn next" aria-label="Next slide">
+                    <button type="button" id="card-next-btn" class="card-nav-btn next" aria-label="Next topic">
                       <svg viewBox="0 0 24 24" width="0.875rem" height="0.875rem" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M5 12h14M13 6l6 6-6 6"/>
                       </svg>
@@ -124,27 +161,31 @@
               </span>
               <span class="partner-item">
                 <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
-                PyTorch
-              </span>
-              <span class="partner-item">
-                <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
                 SQL
               </span>
               <span class="partner-item">
                 <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
-                TensorFlow
+                MongoDB
               </span>
               <span class="partner-item">
                 <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
-                Spark
+                Advanced Excel
               </span>
               <span class="partner-item">
                 <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
-                Docker
+                Java
               </span>
               <span class="partner-item">
                 <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
-                LangChain
+                DSA
+              </span>
+              <span class="partner-item">
+                <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+                Time Series
+              </span>
+              <span class="partner-item">
+                <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
+                ML
               </span>
             </div>
           </div>

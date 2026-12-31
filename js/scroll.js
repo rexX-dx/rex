@@ -1,10 +1,27 @@
 /**
- * Lenis Smooth Scroll, Scroll Lock & Anchor Smooth Scrolling
+ * Lenis Smooth Scroll, Scroll Lock, Refresh Button & Anchor Smooth Scrolling
  */
 export let lenis = null;
 export let scrollEnabled = true;
 
 export async function initScroll() {
+  // Bind refresh buttons immediately (e.g. top-left "Hi Ritama" brand button)
+  document.querySelectorAll('[data-refresh-page]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.location.reload();
+    });
+  });
+
+  // Bind smooth anchor scroll buttons immediately (even before Lenis finishes loading)
+  document.querySelectorAll('[data-scroll-to]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const targetId = btn.getAttribute('data-scroll-to');
+      scrollToId(targetId);
+    });
+  });
+
   try {
     const mod = await import('lenis');
     const Lenis = mod.default || mod;
@@ -19,14 +36,6 @@ export async function initScroll() {
     console.warn('Lenis could not be loaded via CDN, falling back to native scroll:', e);
     window.scrollTo(0, 0);
   }
-
-  document.querySelectorAll('[data-scroll-to]').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      e.preventDefault();
-      const targetId = btn.getAttribute('data-scroll-to');
-      scrollToId(targetId);
-    });
-  });
 }
 
 export function stopScroll() {

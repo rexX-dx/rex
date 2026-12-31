@@ -52,8 +52,8 @@ export function initAnimations() {
   // Word-reveal preprocessing for About statement
   const aboutH2 = document.getElementById('about-statement');
   if (aboutH2) {
-    const part1 = "I partner with forward-thinking teams to build ";
-    const part2 = "predictive models, robust data pipelines, and intelligent AI systems that unlock strategic value.";
+    const part1 = "MSc Data Science student & CS grad ";
+    const part2 = "turning complex data into scalable, production-ready ML solutions.";
     
     const words1 = part1.trim().split(/\s+/);
     const words2 = part2.trim().split(/\s+/);

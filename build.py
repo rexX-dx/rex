@@ -46,8 +46,8 @@ HTML_TEMPLATE_TOP = """<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lumora — Independent Design & Engineering Studio | Data Science & AI</title>
-  <meta name="description" content="Portfolio of an independent Data Scientist & Machine Learning Engineer crafting predictive models, data systems, and intelligent AI architectures." />
+  <title>Hi Ritama — Ritama Dutta | Data Science & ML Portfolio</title>
+  <meta name="description" content="Portfolio of Ritama Dutta — MSc Data Science student & CS grad turning complex data into scalable, production-ready ML solutions." />
   <meta name="theme-color" content="#0a0a0a" />
 
   <!-- Preload Critical Hero Imagery for Instant Liquid Reveal -->

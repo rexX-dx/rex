@@ -1,5 +1,5 @@
 /**
- * NavMenu Overlay & Request / Contact Modal Controller
+ * NavMenu Overlay, Connect Links Modal & Request / Contact Modal Controller
  */
 import { stopScroll, startScroll, scrollToId } from './scroll.js';
 
@@ -34,6 +34,67 @@ export function initModals() {
     });
   });
 
+  // Connect Links Modal (LinkedIn, GitHub, Email, Download Resume)
+  const connectOverlay = document.getElementById('connect-modal-overlay');
+  const connectCloseBtn = document.getElementById('connect-modal-close-btn');
+  const switchToRequestBtn = document.getElementById('switch-to-request-btn');
+  const copyEmailBtn = document.getElementById('copy-email-btn');
+
+  function openConnectModal() {
+    stopScroll();
+    if (connectOverlay) connectOverlay.classList.add('open');
+  }
+
+  function closeConnectModal() {
+    if (connectOverlay) connectOverlay.classList.remove('open');
+    startScroll();
+  }
+
+  document.querySelectorAll('[data-open-modal="connect"]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      if (navOverlay && navOverlay.classList.contains('open')) {
+        closeNavMenu();
+        setTimeout(openConnectModal, 200);
+      } else {
+        openConnectModal();
+      }
+    });
+  });
+
+  if (connectCloseBtn) connectCloseBtn.addEventListener('click', closeConnectModal);
+
+  if (connectOverlay) {
+    connectOverlay.addEventListener('click', (e) => {
+      if (e.target === connectOverlay) {
+        closeConnectModal();
+      }
+    });
+  }
+
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener('click', async (e) => {
+      e.stopPropagation();
+      const email = copyEmailBtn.getAttribute('data-copy-email') || 'duttaritama65@gmail.com';
+      try {
+        await navigator.clipboard.writeText(email);
+      } catch (err) {
+        const temp = document.createElement('input');
+        temp.value = email;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+      }
+      copyEmailBtn.textContent = 'Copied!';
+      copyEmailBtn.classList.add('copied');
+      setTimeout(() => {
+        copyEmailBtn.textContent = 'Copy';
+        copyEmailBtn.classList.remove('copied');
+      }, 1800);
+    });
+  }
+
   // Request / Contact Modal
   const modalOverlay = document.getElementById('request-modal-overlay');
   const modalCloseBtn = document.getElementById('modal-close-btn');
@@ -62,6 +123,13 @@ export function initModals() {
     }, 300);
   }
 
+  if (switchToRequestBtn) {
+    switchToRequestBtn.addEventListener('click', () => {
+      closeConnectModal();
+      setTimeout(openRequestModal, 200);
+    });
+  }
+
   document.querySelectorAll('[data-open-modal="request"]').forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
@@ -87,7 +155,8 @@ export function initModals() {
 
   window.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      if (modalOverlay && modalOverlay.classList.contains('open')) closeRequestModal();
+      if (connectOverlay && connectOverlay.classList.contains('open')) closeConnectModal();
+      else if (modalOverlay && modalOverlay.classList.contains('open')) closeRequestModal();
       else if (navOverlay && navOverlay.classList.contains('open')) closeNavMenu();
     }
   });
