@@ -99,8 +99,8 @@ export function initAnimations() {
     const vh = window.innerHeight;
     statElements.forEach(el => {
       const rect = el.getBoundingClientRect();
-      const startY = vh;
-      const endY = vh / 2 - rect.height / 2;
+      const startY = vh * 1.02;
+      const endY = vh * 0.72;
       const progress = Math.min(Math.max((startY - rect.top) / (startY - endY), 0), 1);
       const target = parseFloat(el.getAttribute('data-stat-target'));
       const current = Math.round(progress * target);
