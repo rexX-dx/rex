@@ -38,7 +38,8 @@ JS_MODULES = [
     'liquid-reveal.js',
     'carousel.js',
     'clock.js',
-    'modals.js'
+    'modals.js',
+    'live-previews.js'
 ]
 
 HTML_TEMPLATE_TOP = """<!DOCTYPE html>
@@ -96,6 +97,7 @@ def bundle_javascript():
   initCarousel();
   initClock();
   initModals();
+  initLivePreviews();
   initScroll();
 """)
 

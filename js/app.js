@@ -10,6 +10,7 @@ import { initLiquidReveal } from './liquid-reveal.js';
 import { initCarousel } from './carousel.js';
 import { initClock } from './clock.js';
 import { initModals } from './modals.js';
+import { initLivePreviews } from './live-previews.js';
 
 function bootstrap() {
   // 1. Initialize layout & UI immediately without blocking
@@ -20,6 +21,7 @@ function bootstrap() {
   initCarousel();
   initClock();
   initModals();
+  initLivePreviews();
 
   // 2. Load Lenis smooth scroll in parallel in the background (non-blocking)
   initScroll().catch(err => {
