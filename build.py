@@ -10,6 +10,7 @@ import os
 import sys
 import time
 import re
+import base64
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SECTIONS_DIR = os.path.join(BASE_DIR, 'sections')
@@ -52,10 +53,11 @@ HTML_TEMPLATE_TOP = """<!DOCTYPE html>
   <meta name="theme-color" content="#0a0a0a" />
 
   <!-- Favicon (Transparent Cutout) -->
-  <link rel="icon" type="image/png" sizes="256x256" href="favicon.png" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-  <link rel="shortcut icon" href="favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  __FAVICON_DATA_LINK__
+  <link rel="icon" type="image/png" sizes="256x256" href="favicon.png?v=2" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2" />
+  <link rel="shortcut icon" href="favicon.ico?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2" />
 
   <!-- Preload Critical Hero Imagery for Instant Liquid Reveal -->
   <link rel="preload" as="image" href="hero-bw.jpg">
@@ -110,7 +112,16 @@ def bundle_javascript():
     return "\n\n".join(code_blocks)
 
 def build():
-    parts = [HTML_TEMPLATE_TOP]
+    top_html = HTML_TEMPLATE_TOP
+    fav_path = os.path.join(BASE_DIR, 'favicon-32x32.png')
+    if os.path.exists(fav_path):
+        with open(fav_path, 'rb') as ff:
+            fav_b64 = base64.b64encode(ff.read()).decode('ascii')
+        fav_tag = f'<link rel="icon" type="image/png" href="data:image/png;base64,{fav_b64}" />'
+    else:
+        fav_tag = ''
+    top_html = top_html.replace('__FAVICON_DATA_LINK__', fav_tag)
+    parts = [top_html]
     in_main = False
 
     for filename, label in SECTIONS:
