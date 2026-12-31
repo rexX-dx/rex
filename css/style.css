@@ -1292,7 +1292,7 @@
       background: #ffffff;
     }
     .portfolio-shell {
-      padding: 2.5rem 1.25rem 5rem;
+      padding: clamp(2rem, 4vh, 3.5rem) 1.25rem clamp(3rem, 6vh, 5rem);
     }
     @media (min-width: 640px) {
       .portfolio-shell {
@@ -1301,7 +1301,7 @@
     }
     @media (min-width: 1024px) {
       .portfolio-shell {
-        padding-bottom: 7rem;
+        padding-bottom: clamp(3.5rem, 6vh, 5.5rem);
       }
     }
     .portfolio-header {
@@ -1309,7 +1309,7 @@
       flex-direction: column;
       align-items: center;
       text-align: center;
-      margin-bottom: 3rem;
+      margin-bottom: clamp(1.5rem, 3.2vh, 2.5rem);
     }
     .portfolio-eyebrow {
       opacity: 0;
@@ -1321,20 +1321,15 @@
       transform: translateY(0);
     }
     .portfolio-h2 {
-      font-size: 2.25rem;
+      font-size: clamp(1.75rem, 4.4vh, 2.75rem);
       font-weight: 600;
       letter-spacing: -0.02em;
-      margin-top: 1rem;
-    }
-    @media (min-width: 640px) {
-      .portfolio-h2 {
-        font-size: 3rem;
-      }
+      margin-top: 0.75rem;
     }
     .portfolio-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 1.5rem;
+      gap: clamp(1rem, 1.8vw, 1.5rem);
     }
     @media (min-width: 768px) {
       .portfolio-grid {
@@ -1343,8 +1338,9 @@
     }
     .portfolio-item {
       display: flex;
+      min-width: 0;
       opacity: 0;
-      transform: translateY(48px);
+      transform: translateY(36px);
       transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .portfolio-item.revealed {
@@ -1354,30 +1350,26 @@
     .portfolio-card {
       position: relative;
       width: 100%;
+      max-width: 100%;
+      min-width: 0;
       height: 100%;
-      min-height: 22rem;
+      min-height: clamp(17rem, 35vh, 21.5rem);
       overflow: hidden;
-      border-radius: var(--radius-card);
+      border-radius: clamp(1.25rem, 1.8vw, 1.75rem);
       background: var(--ink);
-      padding: 1.5rem;
+      padding: clamp(1.125rem, 2.2vw, 1.625rem);
       color: #fff;
       box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.05);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 4.5rem;
+      gap: clamp(2.5rem, 6vh, 4rem);
       text-decoration: none;
       transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    @media (min-width: 640px) {
-      .portfolio-card {
-        min-height: 26rem;
-        padding: 2rem;
-      }
-    }
     @media (hover: hover) and (pointer: fine) {
       .portfolio-card:hover {
-        transform: translateY(-8px) scale(1.012);
+        transform: translateY(-6px) scale(1.01);
       }
     }
     .card-top-meta {
@@ -1392,15 +1384,16 @@
       z-index: 2;
     }
     .card-badge {
-      width: 2.75rem;
-      height: 2.75rem;
+      width: clamp(2.125rem, 3.2vw, 2.5rem);
+      height: clamp(2.125rem, 3.2vw, 2.5rem);
       display: grid;
       place-items: center;
       border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.12);
       color: #fff;
-      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.15);
-      font-size: 1.125rem;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18);
+      font-size: 1rem;
+      flex-shrink: 0;
       transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
     }
     @media (hover: hover) and (pointer: fine) {
@@ -1410,7 +1403,9 @@
     }
     .card-watermark {
       position: absolute;
-      inset: 0;
+      inset-inline: 0;
+      top: 0;
+      bottom: 34%;
       display: grid;
       place-items: center;
       pointer-events: none;
@@ -1419,7 +1414,7 @@
     .watermark-spark {
       display: flex;
       align-items: flex-start;
-      font-size: 4.5rem;
+      font-size: clamp(3rem, 6vh, 4rem);
       color: rgba(255, 255, 255, 0.85);
     }
     .watermark-reg {
@@ -1436,15 +1431,10 @@
 
     /* Live Website Preview Backdrop for Project Cards */
     .portfolio-card.has-preview {
-      gap: 9.5rem;
+      gap: clamp(6.5rem, 15.5vh, 10.5rem);
+      min-height: clamp(18.5rem, 43vh, 23.5rem);
       box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 18px 42px -18px rgba(0, 0, 0, 0.55);
       transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
-    }
-    @media (min-width: 640px) {
-      .portfolio-card.has-preview {
-        gap: 12.5rem;
-        min-height: 29rem;
-      }
     }
     @media (hover: hover) and (pointer: fine) {
       .portfolio-card.has-preview:hover {
@@ -1463,7 +1453,7 @@
       top: 0;
       left: 0;
       right: 0;
-      height: 76%;
+      height: 70%;
       z-index: 0;
       overflow: hidden;
       pointer-events: none;
@@ -1597,27 +1587,27 @@
       border-color: rgba(255, 255, 255, 0.28);
     }
     .card-title {
-      font-size: 1.5rem;
+      font-size: clamp(1.15rem, 2.2vh, 1.5rem);
       font-weight: 500;
+      line-height: 1.25;
       letter-spacing: -0.01em;
     }
-    @media (min-width: 640px) {
-      .card-title {
-        font-size: 1.875rem;
-      }
-    }
     .card-desc {
-      margin-top: 0.5rem;
-      max-width: 28rem;
-      font-size: 0.875rem;
-      color: rgba(255, 255, 255, 0.6);
-      line-height: 1.45;
+      margin-top: 0.4rem;
+      max-width: 30rem;
+      font-size: clamp(0.75rem, 1.35vh, 0.85rem);
+      color: rgba(255, 255, 255, 0.65);
+      line-height: 1.42;
     }
     .card-tags {
-      margin-top: 1.25rem;
+      margin-top: 0.875rem;
       display: flex;
       flex-wrap: wrap;
-      gap: 0.5rem;
+      gap: 0.4rem;
+    }
+    .portfolio-card .tag-chip {
+      padding: 0.34rem 0.72rem;
+      font-size: 0.72rem;
     }
 
     /* ==========================================================
