@@ -772,6 +772,20 @@
       object-fit: cover;
       display: block;
     }
+    .hero-card-tile-logo {
+      width: 3.75rem;
+      height: 3.75rem;
+      object-fit: contain;
+      display: block;
+      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.5));
+    }
+    .brand-logo-img {
+      width: 1.6rem;
+      height: 1.6rem;
+      object-fit: contain;
+      display: block;
+      flex-shrink: 0;
+    }
     .tile-placeholder-label {
       font-size: 0.5625rem;
       font-weight: 500;
